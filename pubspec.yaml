@@ -9,6 +9,10 @@ dependencies:
   meta: ^1.11.0
   protobuf: ^6.0.0
   protobuf_serializable_components:
-    path: ../protobuf_serializable_components
+    git:
+      url: https://github.com/vunyunt/protobuf_serializable_components.git
+      ref: main
   frogsoup_model:
-    path: ../../frogsoup/frogSoupModel
+    git:
+      url: https://github.com/Pingu7731/frogSoupModel.git
+      ref: main
