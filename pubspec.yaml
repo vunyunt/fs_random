@@ -1,0 +1,14 @@
+name: fs_random
+description: Shared randomizer and random variable realizers for Drisc and FrogSoup.
+version: 1.0.0
+
+environment:
+  sdk: ^3.12.1
+
+dependencies:
+  meta: ^1.11.0
+  protobuf: ^6.0.0
+  protobuf_serializable_components:
+    path: ../protobuf_serializable_components
+  frogsoup_model:
+    path: ../../frogsoup/frogSoupModel
